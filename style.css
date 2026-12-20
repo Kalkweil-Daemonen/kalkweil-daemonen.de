@@ -9,3 +9,6 @@ header nav[aria-label="Hauptnavigation"]{align-items:center;gap:7px 16px}
 header nav a.nav-stonecross::before{display:none!important;content:none!important}
 header nav a.nav-stonecross:not([aria-current="page"]):hover img{filter:brightness(.85) sepia(1) saturate(8) hue-rotate(315deg)}
 @media(max-width:700px){header nav[aria-label="Hauptnavigation"]{gap:5px 13px;width:100%;max-width:100%}}
+
+/* Besucherstatistik: freiwillige, gleichwertige Auswahl */
+.privacy-choice-link{background:none;border:0;padding:0;cursor:pointer;font:inherit;font-weight:700;text-align:left}.analytics-choice[hidden]{display:none!important}.analytics-choice{position:fixed;bottom:16px;right:16px;z-index:30;width:min(440px,calc(100% - 32px));background:#1b1b1e;color:#f6f4f2;border:1px solid #525256;border-radius:6px;padding:18px 20px;box-shadow:0 6px 24px #0009;font-size:14px;line-height:1.55}.analytics-choice strong{font-size:17px}.analytics-choice p{margin:8px 0 14px}.analytics-choice-buttons{display:flex;gap:12px}.analytics-choice-buttons button{flex:1;background:#252529;border:1px solid #777;color:#fff;border-radius:3px;padding:10px 12px;font:inherit;font-weight:700;cursor:pointer}.analytics-choice-buttons button:hover{border-color:#ff666b}.analytics-choice-buttons button:focus-visible,.privacy-choice-link:focus-visible{outline:2px solid #ff666b;outline-offset:3px}
